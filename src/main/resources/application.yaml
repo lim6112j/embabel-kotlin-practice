@@ -1,12 +1,13 @@
 embabel:
   models:
-    default-llm: "claude-3-5-haiku-latest" # Your chosen OpenRouter model
+    default-llm: "anthropic/claude-3.5-haiku" # Custom OpenRouter model from CustomOpenAiCompatibleModels
   agent:
     platform:
+      autonomy:
+        agent-confidence-cut-off: 0.25
+      ranking:
+        llm: "anthropic/claude-3.5-haiku"
       models:
-        openai:
-          custom:
-            base-url: "https://openrouter.ai/v1"
-            api-key: "${OPENROUTER_API_KEY}"
+        openrouter
     logging:
       personality: "starwars"
