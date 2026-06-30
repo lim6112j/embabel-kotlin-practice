@@ -27,7 +27,7 @@ class CustomOpenAiCompatibleModels(
         fun myGreatModel(): LlmService<*> {
                 // Call superclass method
                 return openAiCompatibleLlm(
-                        model = "anthropic/claude-3.5-haiku",
+                        model = "anthropic/claude-3-haiku",
                         provider = "openrouter",
                         knowledgeCutoffDate = LocalDate.of(2025, 1, 1),
                         pricingModel =

@@ -1,12 +1,12 @@
 embabel:
   models:
-    default-llm: "anthropic/claude-3.5-haiku" # Custom OpenRouter model from CustomOpenAiCompatibleModels
+    default-llm: "anthropic/claude-3-haiku" # Custom OpenRouter model from CustomOpenAiCompatibleModels
   agent:
     platform:
       autonomy:
         agent-confidence-cut-off: 0.25
       ranking:
-        llm: "anthropic/claude-3.5-haiku"
+        llm: "anthropic/claude-3-haiku"
       models:
         openrouter
     logging:
